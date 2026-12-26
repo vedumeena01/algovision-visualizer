@@ -1,36 +1,33 @@
-# 🔮 AlgoVision — Interactive Algorithm Visualizer & DSA Studio
+# AlgoVision: Sorting Algorithm Visualizer
 
-[![JavaScript](https://img.shields.io/badge/Language-JavaScript%20(ES6%2B)-F7DF1E.svg?logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![React](https://img.shields.io/badge/UI-Modern%20Web%20App-61DAFB.svg?logo=react)](https://reactjs.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E.svg?logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-An interactive, responsive web application engineered to visually render **sorting algorithms** (Merge Sort, Quick Sort, Bubble Sort, Insertion Sort) and **graph pathfinding algorithms** (Dijkstra's, BFS, DFS) step-by-step.
+A single-page web app that shows step by step how sorting algorithms work.
 
----
+## Features
 
-## ⚡ Key Highlights
+- **Four algorithms:** Bubble Sort, Insertion Sort, Selection Sort and Quick Sort.
+- **Animated bars** for each step.
+- **Live counters** for comparisons and swaps.
+- **Controls** for array size (15 to 65) and speed.
+- **No build step:** plain HTML, JavaScript and Tailwind CSS (CDN).
 
-- 📊 **Sorting Visualizer:** Compare $O(N^2)$ vs $O(N \log N)$ sorting complexities with real-time bar height transitions.
-- ⏱️ **Granular Playback Controls:** Adjustable execution speed sliders (1ms to 200ms delay) and custom array size generators (10 to 100 elements).
-- 🧩 **Graph & Pathfinding Mode:** Grid-based visualization of shortest-path discovery using Dijkstra's Algorithm and Breadth-First Search.
-- 🎨 **Modern Aesthetics:** Dark mode glassmorphism UI built with modern CSS3 Grid, Flexbox, and smooth 60fps animations.
+## Run locally
 
----
+Open `index.html` in a browser, or start a local server:
 
-## 🚀 Running Locally
-
-### Option 1: Direct in Browser
-Simply open `index.html` in any modern web browser!
-
-### Option 2: Local HTTP Server
 ```bash
-# Using Python
 python -m http.server 3000
-
-# Open http://localhost:3000
 ```
 
----
+Then open `http://localhost:3000`.
 
-## 📜 License
-Distributed under the MIT License.
+## Ideas for later
+
+- Merge Sort and Heap Sort
+- Graph algorithms such as BFS, DFS and Dijkstra
+
+## License
+
+[MIT](LICENSE)
